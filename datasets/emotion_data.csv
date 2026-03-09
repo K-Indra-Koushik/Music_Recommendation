@@ -1,0 +1,36 @@
+text_message,emotion_label
+I am so happy today!,Happy
+I feel great about this.,Happy
+This is a wonderful day.,Happy
+I love this!,Happy
+Feeling very happy and energetic.,Happy
+I am feeling very sad.,Sad
+I feel down and lonely.,Sad
+This is so heartbreaking.,Sad
+I'm crying and feel miserable.,Sad
+I feel so depressed.,Sad
+I am so angry right now!,Angry
+This makes me so mad.,Angry
+I'm furious about what happened.,Angry
+I hate this situation!,Angry
+I'm very annoyed.,Angry
+I'm feeling very relaxed.,Relaxed
+This is so peaceful.,Relaxed
+I feel calm and steady.,Relaxed
+I'm at ease.,Relaxed
+A very chill day.,Relaxed
+I am excited for the trip!,Excited
+I can't wait to see you!,Excited
+This is so thrilling!,Excited
+I'm pumped for the game!,Excited
+So much energy and excitement!,Excited
+I feel very anxious about the exam.,Anxious
+I'm worried about the future.,Anxious
+This is very stressful.,Anxious
+I'm feeling uneasy.,Anxious
+I'm so nervous.,Anxious
+The weather is okay.,Neutral
+I'm just sitting here.,Neutral
+Nothing much happening.,Neutral
+It's an ordinary day.,Neutral
+I have no strong feelings.,Neutral
